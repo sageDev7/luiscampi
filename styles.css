@@ -443,3 +443,53 @@ body.nav-open .mnav-ov{opacity:1;visibility:visible}
   .cto-form .f-row{grid-template-columns:1fr}
   .cto-form .f-btns .btn{width:100%}
 }
+
+/* ---------- privacidad y 404 (generar_extras.py) ---------- */
+.legal-hero{padding:calc(var(--hdr) + 5rem) 0 3.6rem;background:var(--navy);color:#fff}
+.legal-hero .h2{color:#fff}
+.legal{padding:80px 0 120px;background:var(--ivory)}
+.legal-in>*{max-width:46rem}
+.legal-date{margin-bottom:2.2rem;font-size:.85rem;font-weight:600;color:var(--gold-d)}
+.legal h2{margin:2.4rem 0 .8rem;font-family:var(--head);font-size:1.45rem}
+.legal p,.legal li{color:var(--muted)}
+.legal p+p{margin-top:.8rem}
+.legal ul{display:grid;gap:.5rem;margin:.8rem 0}
+.legal li{position:relative;padding-left:1.3rem}
+.legal li::before{content:"";position:absolute;left:0;top:.8em;width:.55rem;height:1px;background:var(--gold-d)}
+.nf{min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:calc(var(--hdr) + 3rem) 0 4rem;background:var(--ivory)}
+.nf-num{display:block;margin-bottom:1rem;font-family:var(--head);font-size:clamp(6rem,14vw,11rem);line-height:.85;color:var(--gold-d)}
+.nf .lead{margin:1.2rem 0 2rem;max-width:34rem}
+.nf-ctas{display:flex;flex-wrap:wrap;gap:1rem}
+@media (max-width:768px){
+  .legal-hero{padding:calc(var(--hdr) + 3rem) 0 2.6rem;text-align:center}
+  .legal{padding:56px 0 84px}
+  .nf{text-align:center}
+  .nf .lead{margin-left:auto;margin-right:auto}
+  .nf-ctas{flex-direction:column;align-items:center}
+  .nf-ctas .btn{width:100%;max-width:300px}
+}
+.legal-hero{background:linear-gradient(120deg,var(--deep) 0%,var(--navy) 60%,var(--navy-2) 100%)!important;border-bottom:3px solid var(--gold)}
+.legal-hero .h2 em,.nf .h2 em{font-style:normal;color:var(--gold-l)}
+.legal-hero .eyebrow{color:var(--gold-l)}
+.nf{background:linear-gradient(120deg,var(--deep) 0%,var(--navy) 60%,var(--navy-2) 100%)!important;color:var(--muted-d)}
+.nf .h2{color:#fff}
+.nf-num{font-family:var(--caps)!important;color:var(--gold-l)!important}
+.nf .lead{color:var(--muted-d)}
+
+/* isotipo sin el cuadrado de fondo sobre los navy */
+.cto-sello img{width:56px;padding:6px;box-shadow:none;border:1px solid var(--line-g);box-sizing:content-box}
+.placa img{width:130px}
+.marca-iso{height:48px}
+
+/* hero mobile: «cliente–profesional» nunca se parte; en celulares bajos cede el botón secundario */
+.hero-h1 .nw{font-style:normal;white-space:nowrap}
+@media (max-width:768px){
+  .hero-h1{font-size:clamp(1.95rem,8.4vw,2.6rem)}
+  .hero-in{padding-bottom:1.8rem}
+}
+@media (max-width:768px) and (max-height:700px){
+  .hero-h1{font-size:clamp(1.85rem,8vw,2.3rem)}
+  .hero .eyebrow{margin-bottom:.8rem}
+  .hero-ctas .btn-line{display:none}
+  .hero-ctas{margin-top:1.5rem}
+}

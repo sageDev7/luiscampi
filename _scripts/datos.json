@@ -1,0 +1,13 @@
+{
+  "sitio": "Luis Campi & Asociados",
+  "titulo_corto": "Luis Campi & Asociados",
+  "responsable": "Luis Campi & Asociados, estudio jurídico",
+  "domicilio": "",
+  "email": "luiscampi@estudiocampi.com",
+  "telefono": "+54 9 11 4411-1463",
+  "persona": "nosotros",
+  "formulario": true,
+  "btn": "btn-gold",
+  "theme_color": "#021730",
+  "css": {"fondo": "var(--ivory)", "fondo_hero": "var(--navy)", "texto_hero": "#fff", "acento": "var(--gold-d)", "muted": "var(--muted)", "titulos": "var(--head)"}
+}
