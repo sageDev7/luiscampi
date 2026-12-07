@@ -4,7 +4,7 @@
   "use strict";
 
   /* ---------- WhatsApp: número único; cada botón .js-wa trae su propio data-msg ---------- */
-  var WA_NUMBER = ""; // el brief no pide WhatsApp (contacto por formulario a mail)
+  var WA_NUMBER = "5491144111463"; // móvil del Estudio (WhatsApp sumado a pedido de Axel)
   function waUrl(msg) { return "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(msg); }
   document.querySelectorAll(".js-wa").forEach(function (a) {
     a.href = waUrl(a.getAttribute("data-msg") || "Hola, quisiera hacer una consulta.");
@@ -56,7 +56,7 @@
       entries.forEach(function (en) { if (en.isIntersecting) hidden.add(en.target); else hidden.delete(en.target); });
       fab.classList.toggle("hide", hidden.size > 0);
     });
-    document.querySelectorAll("#contacto, #ftr").forEach(function (el) { fio.observe(el); });
+    document.querySelectorAll("#inicio, #contacto, #ftr").forEach(function (el) { fio.observe(el); });
   }
 
   /* ---------- formulario: se envía por email (FormSubmit) o por WhatsApp ----------
