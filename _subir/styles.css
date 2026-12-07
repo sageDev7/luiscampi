@@ -493,3 +493,5 @@ body.nav-open .mnav-ov{opacity:1;visibility:visible}
   .hero-ctas .btn-line{display:none}
   .hero-ctas{margin-top:1.5rem}
 }
+/* contacto: «Desde 1968» con el LC suelto, sin recuadro */
+.cto-sello img{width:58px;padding:0;border:0;box-shadow:none}
