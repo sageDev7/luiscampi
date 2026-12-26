@@ -500,3 +500,56 @@ body.nav-open .mnav-ov{opacity:1;visibility:visible}
 .wa-float{position:fixed;right:22px;bottom:22px;z-index:40;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:var(--gold-l);font-size:1.7rem;box-shadow:inset 0 0 0 2px var(--gold),0 14px 28px -10px rgba(0,0,0,.6);transition:opacity .35s,transform .35s var(--ease),background .3s,color .3s}
 .wa-float:hover{background:var(--gold);color:var(--deep)}
 .wa-float.hide{opacity:0;transform:translateY(16px);pointer-events:none}
+
+/* =========================================================
+   CAMBIOS DEL CLIENTE (26/12)
+   ========================================================= */
+/* logo completo en el header en todos los anchos (centrado en mobile) */
+.marca-full{display:block}
+.marca-iso{display:none}
+@media (max-width:1150px){ .marca-full,.hdr.sc .marca-full{height:46px} }
+@media (max-width:768px){
+  .marca-full,.hdr.sc .marca-full{height:42px}
+}
+/* asesoramiento: textos más extensos, en dos columnas */
+.ase{grid-template-columns:1fr 1fr}
+.ase article,.ase article+article{padding:2.8rem 3rem 2.8rem 0;border-left:0}
+.ase article:nth-child(even){padding:2.8rem 0 2.8rem 3rem;border-left:1px solid var(--line-d)}
+.ase article:nth-child(n+3){border-top:1px solid var(--line-d)}
+.ase h3{font-size:1.6rem}
+.ase p+p{margin-top:.9rem}
+@media (max-width:768px){
+  .ase{grid-template-columns:1fr}
+  .ase article,.ase article+article,.ase article:nth-child(even){padding:2.2rem 0;border-left:0}
+}
+/* staff: retratos B/N sobre biblioteca jurídica */
+.ficha{padding:0 0 2.2rem;overflow:hidden}
+.ficha>*:not(.ficha-foto){margin-left:2rem!important;margin-right:2rem!important}
+.ficha-foto{position:relative;aspect-ratio:5/6;margin-bottom:1.7rem;overflow:hidden;background:var(--deep)}
+.ficha-foto>img{width:100%;height:100%;object-fit:cover}
+.ficha-foto-vacia{display:grid;place-items:center;background:linear-gradient(rgba(1,14,31,.45),rgba(1,14,31,.6)),url(./img/staff-biblioteca.jpg) center/cover}
+.ficha-foto-vacia>img{width:42%;height:auto}
+/* quiénes confían en nosotros */
+.rubros{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.rubros li{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.1rem;min-height:190px;padding:1.8rem 1.4rem;background:var(--paper);border:1px solid var(--line);text-align:center;transition:border-color .35s,background .35s}
+.rubros li:hover{border-color:var(--gold);background:#fff}
+.rubros i{font-size:3.1rem;line-height:1;color:var(--navy)}
+.rubros span{max-width:17rem;font-size:.82rem;font-weight:700;letter-spacing:.1em;line-height:1.5;text-transform:uppercase;color:var(--navy);text-wrap:balance}
+@media (max-width:768px){
+  .rubros{grid-template-columns:1fr 1fr;gap:.7rem}
+  .rubros li{min-height:158px;padding:1.3rem .7rem;gap:.8rem}
+  .rubros li:last-child{grid-column:1/-1}
+  .rubros i{font-size:2.5rem}
+  .rubros span{font-size:clamp(.6rem,2.75vw,.76rem);letter-spacing:.04em}
+}
+/* Palacio de Justicia, a sangre */
+.palacio{height:clamp(260px,34vw,520px);background:url(./img/palacio.jpg) 40% 6%/cover no-repeat;border-top:3px solid var(--gold)}
+/* pestaña activa: mantiene el navy también con el mouse encima */
+.tab-list button[aria-selected="true"]:hover{background:var(--navy)}
+/* hero desktop más liviano: H1 en tres líneas parejas */
+@media (min-width:1025px){
+  .hero-h1{font-size:clamp(2.7rem,3.9vw,3.55rem);line-height:1.1}
+  .hero-h1 span{white-space:nowrap}
+}
+@media (max-width:360px){ .marca-full,.hdr.sc .marca-full{height:36px} }
+@media (min-width:1025px) and (max-width:1150px){ .hero-txt{max-width:510px} }
