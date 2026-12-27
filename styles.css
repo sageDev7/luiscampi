@@ -262,7 +262,7 @@ body.nav-open .mnav-ov{opacity:1;visibility:visible}
   .placa img{width:120px}
   .tabs{grid-template-columns:300px 1fr}
 }
-@media (max-width:1024px){
+@media (max-width:900px){
   .nav{display:none}
   .burger{display:block}
   /* hero: la fachada a sangre detrás del texto */
@@ -371,7 +371,7 @@ body.nav-open .mnav-ov{opacity:1;visibility:visible}
 .hero-foto img{object-position:46% 92%}
 @media (max-width:1150px){ .placa{right:2rem} }
 /* áreas: lista y panel del mismo alto; todos los paneles en la misma celda (el alto no salta al cambiar) */
-@media (min-width:1025px){
+@media (min-width:901px){
   .tabs{grid-template-columns:400px 1fr;gap:0;align-items:stretch;border:1px solid var(--line);background:var(--paper);box-shadow:0 30px 60px -45px rgba(1,14,31,.5)}
   .tab-list{border-top:0;background:var(--ivory);border-right:1px solid var(--line)}
   .tab-list button{flex:1;font-size:1.08rem;padding:0 1.4rem;min-height:72px;white-space:nowrap;border-left-width:4px}
@@ -382,7 +382,7 @@ body.nav-open .mnav-ov{opacity:1;visibility:visible}
   .tab-p::before{content:"";position:absolute;left:3.4rem;top:0;width:64px;height:3px;background:var(--gold)}
   .tp-n{top:2rem;right:2.4rem}
 }
-@media (min-width:1025px) and (max-width:1150px){
+@media (min-width:901px) and (max-width:1150px){
   .tabs{grid-template-columns:340px 1fr}
   .tab-list button{font-size:.98rem;padding:0 1rem}
 }
@@ -390,7 +390,7 @@ body.nav-open .mnav-ov{opacity:1;visibility:visible}
 #areas .sec-head-split .lead{padding-bottom:.5rem}
 
 /* áreas: un solo tono (papel) en todo el bloque; la lista se separa solo con líneas */
-@media (min-width:1025px){
+@media (min-width:901px){
   .tab-list{background:var(--paper)}
   .tab-list button:hover{background:rgba(2,23,48,.035)}
   .tabs{border-color:rgba(2,23,48,.1)}
@@ -428,7 +428,7 @@ body.nav-open .mnav-ov{opacity:1;visibility:visible}
 .cto-form .field{margin-bottom:1.5rem}
 .cto-form .f-row{gap:0 2rem}
 .cto-form .f-btns{justify-content:flex-start;margin-top:.6rem}
-@media (max-width:1024px){
+@media (max-width:900px){
   .cto{grid-template-columns:1fr;min-height:0}
   .cto-izq,.cto-der{justify-content:center;padding:84px 1.5rem}
   .cto-izq-in,.cto-der-in{max-width:620px;margin:0 auto}
@@ -527,8 +527,6 @@ body.nav-open .mnav-ov{opacity:1;visibility:visible}
 .ficha>*:not(.ficha-foto){margin-left:2rem!important;margin-right:2rem!important}
 .ficha-foto{position:relative;aspect-ratio:5/6;margin-bottom:1.7rem;overflow:hidden;background:var(--deep)}
 .ficha-foto>img{width:100%;height:100%;object-fit:cover}
-.ficha-foto-vacia{display:grid;place-items:center;background:linear-gradient(rgba(1,14,31,.45),rgba(1,14,31,.6)),url(./img/staff-biblioteca.jpg) center/cover}
-.ficha-foto-vacia>img{width:42%;height:auto}
 /* quiénes confían en nosotros */
 .rubros{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
 .rubros li{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.1rem;min-height:190px;padding:1.8rem 1.4rem;background:var(--paper);border:1px solid var(--line);text-align:center;transition:border-color .35s,background .35s}
@@ -547,9 +545,48 @@ body.nav-open .mnav-ov{opacity:1;visibility:visible}
 /* pestaña activa: mantiene el navy también con el mouse encima */
 .tab-list button[aria-selected="true"]:hover{background:var(--navy)}
 /* hero desktop más liviano: H1 en tres líneas parejas */
-@media (min-width:1025px){
+@media (min-width:901px){
   .hero-h1{font-size:clamp(2.7rem,3.9vw,3.55rem);line-height:1.1}
   .hero-h1 span{white-space:nowrap}
 }
 @media (max-width:360px){ .marca-full,.hdr.sc .marca-full{height:36px} }
-@media (min-width:1025px) and (max-width:1150px){ .hero-txt{max-width:510px} }
+@media (min-width:901px) and (max-width:1150px){ .hero-txt{max-width:510px} }
+
+/* =========================================================
+   CAMBIOS DEL CLIENTE (27/12)
+   ========================================================= */
+/* rótulos: filete de cierre también a la derecha */
+.eyebrow::after{content:"";flex:none;width:40px;height:1.5px;background:var(--gold)}
+@media (max-width:768px){ .eyebrow::after{width:22px} }
+/* cita: comilla de cierre */
+.cita::after{content:"”";margin-left:.12em;font-size:3.4rem;line-height:0;vertical-align:-.42em;color:var(--gold)}
+/* notebooks con zoom de Windows (901–1100px): mantienen el diseño de escritorio, más compacto */
+@media (min-width:901px) and (max-width:1100px){
+  .hdr{padding:0 1.5rem}
+  .hdr-in{gap:2rem}
+  .marca-full,.hdr.sc .marca-full{height:42px}
+  .nav{gap:1.3rem}
+  .nav a:not(.btn){letter-spacing:.12em}
+  .hero-txt{max-width:500px}
+  .hero-h1{font-size:2.55rem}
+  .hero-lead{font-size:1.02rem}
+  .placa{width:180px}
+  .placa img{width:100px}
+  .placa-ano{font-size:1.6rem}
+  .hero-datos li{padding:0 .9rem}
+  .hero-datos b{font-size:1.12rem}
+  .hero-datos span{font-size:.64rem;letter-spacing:.08em}
+  .estudio{gap:3.4rem}
+  .pilares{gap:1rem}
+  .pilares li{padding:1.8rem 1.4rem}
+  .tabs{grid-template-columns:310px 1fr}
+  .tab-list button{white-space:normal;font-size:.98rem;line-height:1.25;padding:0 1rem}
+  .tab-p{padding:2.6rem 2.2rem}
+  .tab-p::before{left:2.2rem}
+  .equipo{gap:1rem}
+  .ficha>*:not(.ficha-foto){margin-left:1.3rem!important;margin-right:1.3rem!important}
+  .ficha h3{font-size:1.5rem}
+  .cto-izq{padding-right:3rem}
+  .cto-der{padding-left:3rem}
+  .cto-datos a,.cto-datos span{font-size:1.25rem}
+}

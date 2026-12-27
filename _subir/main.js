@@ -147,7 +147,7 @@
   });
 })();
 
-/* ---------- áreas: pestañas (en ≤1024 se muestran todas apiladas por CSS) ---------- */
+/* ---------- áreas: pestañas (en ≤900 se muestran todas apiladas por CSS) ---------- */
 (function () {
   var tabs = document.getElementById("tabs");
   if (!tabs) return;
